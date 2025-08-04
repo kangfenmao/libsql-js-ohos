@@ -1,0 +1,30 @@
+{
+  "name": "@libsql/ohos-arm64",
+  "description": "Prebuilt binary package for `libsql` on `ohos-arm64`.",
+  "version": "0.5.17",
+  "os": [
+    "ohos"
+  ],
+  "cpu": [
+    "arm64"
+  ],
+  "main": "index.node",
+  "files": [
+    "index.node"
+  ],
+  "neon": {
+    "type": "binary",
+    "rust": "aarch64-unknown-linux-ohos",
+    "node": "ohos-arm64",
+    "platform": "ohos",
+    "arch": "arm64",
+    "abi": "ohos"
+  },
+  "author": "Pekka Enberg <penberg@iki.fi>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tursodatabase/libsql-js.git"
+  },
+  "homepage": "https://github.com/tursodatabase/libsql-js",
+  "license": "MIT"
+}
