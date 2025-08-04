@@ -1,6 +1,42 @@
 [target.x86_64-unknown-linux-musl]
 rustflags = ["-C", "target-feature=-crt-static"]
+
 [target.aarch64-unknown-linux-musl]
 rustflags = ["-C", "target-feature=-crt-static"]
+
 [target.arm-unknown-linux-musleabihf]
 rustflags = ["-C", "target-feature=-crt-static"]
+
+[target.aarch64-unknown-linux-ohos]
+linker = "./scripts/aarch64-unknown-linux-ohos-clang.sh"
+# rustflags = ["-L", "electron-napi-library/lib", "-l", "static=shim"]
+
+[target.aarch64-unknown-linux-ohos.env]
+CC = "./scripts/aarch64-unknown-linux-ohos-clang.sh"
+CXX = "./scripts/aarch64-unknown-linux-ohos-clang++.sh"
+AR = "./scripts/aarch64-unknown-linux-ohos-ar.sh"
+RANLIB = "./scripts/aarch64-unknown-linux-ohos-ranlib.sh"
+CC_aarch64_unknown_linux_ohos = "./scripts/aarch64-unknown-linux-ohos-clang.sh"
+CXX_aarch64_unknown_linux_ohos = "./scripts/aarch64-unknown-linux-ohos-clang++.sh"
+CMAKE_C_COMPILER = "./scripts/aarch64-unknown-linux-ohos-clang.sh"
+CMAKE_CXX_COMPILER = "./scripts/aarch64-unknown-linux-ohos-clang++.sh"
+
+[target.armv7-unknown-linux-ohos]
+linker = "./scripts/armv7-unknown-linux-ohos-clang.sh"
+rustflags = ["-L", "electron-napi-library/lib", "-l", "static=shim"]
+
+[target.armv7-unknown-linux-ohos.env]
+CC = "./scripts/armv7-unknown-linux-ohos-clang.sh"
+CXX = "./scripts/armv7-unknown-linux-ohos-clang++.sh"
+AR = "./scripts/armv7-unknown-linux-ohos-ar.sh"
+RANLIB = "./scripts/armv7-unknown-linux-ohos-ranlib.sh"
+
+[target.x86_64-unknown-linux-ohos]
+linker = "./scripts/x86_64-unknown-linux-ohos-clang.sh"
+rustflags = ["-L", "electron-napi-library/lib", "-l", "static=shim"]
+
+[target.x86_64-unknown-linux-ohos.env]
+CC = "./scripts/x86_64-unknown-linux-ohos-clang.sh"
+CXX = "./scripts/x86_64-unknown-linux-ohos-clang++.sh"
+AR = "./scripts/x86_64-unknown-linux-ohos-ar.sh"
+RANLIB = "./scripts/x86_64-unknown-linux-ohos-ranlib.sh"
